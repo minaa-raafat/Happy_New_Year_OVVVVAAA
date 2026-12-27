@@ -20,6 +20,6 @@ figure:nth-of-type(2){transform:rotate(3deg)}
 img{width:100%;display:block}
 .page h2{font-size:2.8rem}
 .sign{font:2rem "Aref Ruqaa",serif;color:var(--gold)}
-.reveal{opacity:0;transition:opacity 1.4s}.reveal.show{opacity:1}
+.reveal{opacity:1;transition:opacity 1.4s}
 #mute{position:fixed;left:1rem;bottom:1rem;z-index:6;font-size:.95rem;padding:.3rem 1rem}
 @media(prefers-reduced-motion:reduce){.envelope{animation:none}}
